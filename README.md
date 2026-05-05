@@ -1,6 +1,6 @@
 # Global Wallet Ledger API
 
-Backend fintech project focused on building production-oriented evidence for a Backend Engineer role.
+Backend fintech project focused on building production-oriented.
 
 ## Current Phase
 
